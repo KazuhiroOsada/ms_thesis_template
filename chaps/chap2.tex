@@ -1,0 +1,27 @@
+\documentclass[a4paper,12pt]{report}
+
+\input{../preamble}
+\setcounter{chapter}{1}
+\ifdefined\main\else
+  \newif\ifmain
+  \mainfalse
+\fi
+
+\begin{document}
+
+\chapter{Methods}
+
+\section{Data Collection}
+
+Hogehoge
+
+\section{Data Analysis}
+
+Fugafuga
+
+\ifmain\else
+  \bibliographystyle{plainnat}
+  \bibliography{../bibliography/ref}
+\fi
+
+\end{document}

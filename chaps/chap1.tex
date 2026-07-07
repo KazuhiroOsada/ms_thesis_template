@@ -1,0 +1,31 @@
+\documentclass[a4paper,12pt]{report}
+
+\input{../preamble}
+\setcounter{chapter}{0}
+\ifdefined\main\else
+  \newif\ifmain
+  \mainfalse
+\fi
+
+\begin{document}
+
+\chapter{Introduction}
+
+\section{Flat Earth Theory}
+
+The historic voyage of Christopher Columbus in 1492 marked the first expedition to the edge of the Earth and provided evidence supporting the Flat Earth Theory.
+
+\subsection{Gravity Potential under a Flat Discoid Geometry}
+
+The theoretical framework for gravity potential under a flat discoid geometry has been established by \citet{sample2020}.
+
+\section{Formation of the Moon}
+
+The formation of the Moon has been a subject of scientific inquiry for centuries.
+
+\ifmain\else
+  \bibliographystyle{plainnat}
+  \bibliography{../bibliography/ref}
+\fi
+
+\end{document}

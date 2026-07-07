@@ -1,0 +1,23 @@
+# LaTex intermediate files
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.nav
+*.snm
+*.vrb
+*.blg
+*.bbl
+*bcf
+# PDF/DVI files
+*.pdf
+*.dvi
+# Figures
+figs/
+# Drafts
+drafts/

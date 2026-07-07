@@ -1,0 +1,49 @@
+\usepackage[dvipdfmx]{graphicx}
+
+% Follows https://www.eps.s.u-tokyo.ac.jp/wp-content/uploads/2021/05/teisai202009-.pdf
+\usepackage{mathptmx} % Times New Roman
+ % Chapter title format: Times, 14pt, bold
+\usepackage{titlesec}
+\titleformat{\chapter}
+  {\fontsize{14pt}{18pt}\selectfont\bfseries}
+  {Chapter~\thechapter}
+  {1em}
+  {}
+% Section and subsection title format: Times, 12pt, bold (section), bold
+\titleformat{\section}
+  {\fontsize{12pt}{14pt}\selectfont\bfseries}
+  {\thesection}
+  {1em}
+  {}
+\titleformat{\subsection}
+  {\fontsize{12pt}{14pt}\selectfont\bfseries}
+  {\thesubsection}
+  {1em}
+  {}  
+% Single line spacing
+\usepackage{setspace}
+\singlespacing
+% Page margin settings
+\usepackage[
+  top=30mm,
+  bottom=30mm,
+  left=30mm,
+  right=30mm
+]{geometry}
+% Japanese font settings
+\usepackage[deluxe]{otf} % probably HaranoAjiMincho is used
+% Figure settings
+\usepackage[dvipdfmx]{graphics}
+\graphicspath{
+  {figs/}
+  {../figs/}
+}
+% Figure numbering settings
+\usepackage{chngcntr}
+\counterwithin{figure}{chapter}
+\counterwithin{table}{chapter}
+% Bibliography settings
+\usepackage[authoryear]{natbib}
+% Other packages
+\usepackage{physics}
+\usepackage{siunitx}
